@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Marco Luna Advocacia e Assessoria Jurídica — Direito do Trabalho em São Paulo, com atendimento próximo, claro e responsável.">
+<title>Marco Luna | Advocacia Trabalhista</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15181b;--navy:#101a25;--paper:#f5f2ec;--white:#fffdfa;--muted:#686a69;--line:#d9d4cb;--gold:#b79b69;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:"DM Sans",sans-serif;line-height:1.65}a{text-decoration:none;color:inherit}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:20;color:white;transition:.35s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(16,26,37,.97);border-color:rgba(255,255,255,.08);backdrop-filter:blur(10px)}
+.nav{height:84px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;flex-direction:column;line-height:1.05;letter-spacing:.12em}.brand strong{font-family:"Libre Baskerville",serif;font-size:18px;letter-spacing:.08em}.brand span{font-size:9px;margin-top:7px;letter-spacing:.18em;color:#ddd}
+nav{display:flex;gap:32px;align-items:center;font-size:13px}nav a{opacity:.88}nav a:hover{opacity:1;color:#e0c895}.nav-cta{border:1px solid rgba(255,255,255,.45);padding:11px 17px;font-size:12px;letter-spacing:.06em}.menu{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{min-height:760px;background:linear-gradient(90deg,rgba(10,15,20,.94) 0%,rgba(10,15,20,.78) 43%,rgba(10,15,20,.25) 100%),url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85") center/cover;display:flex;align-items:center;color:white}
+.hero-content{padding-top:70px;width:min(680px,100%)}.eyebrow{font-size:11px;letter-spacing:.25em;color:#d7bf91;margin-bottom:25px}.hero h1{font-family:"Libre Baskerville",serif;font-size:clamp(39px,5.2vw,67px);line-height:1.12;font-weight:400;margin:0 0 24px;max-width:650px}.hero h1 em{font-style:normal;color:#e0c895}.hero p{font-size:17px;color:#e7e5df;max-width:590px;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:14px 21px;border:1px solid #d7bf91;font-size:12px;letter-spacing:.08em}.btn.primary{background:#d7bf91;color:#18202a}.btn.secondary{border-color:rgba(255,255,255,.45);color:white}.rating{margin-top:38px;display:flex;gap:15px;align-items:center;font-size:12px;color:#d8d7d2}.stars{color:#d7bf91;letter-spacing:2px;font-size:14px}
+section{padding:115px 0}.intro{background:var(--white)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.kicker{font-size:11px;letter-spacing:.23em;color:#9a7d4c;text-transform:uppercase;margin-bottom:17px}.title{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(31px,4vw,48px);line-height:1.2;margin:0 0 23px}.copy{color:var(--muted);max-width:570px}.photo{height:520px;background:url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85") center/cover;position:relative}.photo:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.45)}
+.focus{background:var(--navy);color:white}.focus .copy{color:#bfc4c8}.focus .title{max-width:620px}.focus-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}.focus-note{border-left:1px solid #8e7650;padding-left:30px;color:#d5d6d4}.areas{margin-top:65px;border-top:1px solid rgba(255,255,255,.16)}.area{display:grid;grid-template-columns:55px 1fr 30px;gap:25px;align-items:center;padding:25px 0;border-bottom:1px solid rgba(255,255,255,.16)}.num{font-family:"Libre Baskerville",serif;color:#c7a873}.area h3{font-family:"Libre Baskerville",serif;font-size:19px;font-weight:400;margin:0 0 5px}.area p{margin:0;color:#aeb4b8;font-size:14px}.arrow{color:#d4ba87}
+.difference{background:#ece8df}.difference .photo{background-image:url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85");height:470px}.principles{margin-top:35px;border-top:1px solid var(--line)}.principle{padding:15px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-size:14px}.principle span:last-child{color:#9a7d4c}
+.reviews{background:var(--white)}.review-head{display:flex;justify-content:space-between;align-items:end;gap:30px}.google{text-align:right}.google strong{font-family:"Libre Baskerville",serif;font-size:25px;font-weight:400}.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:55px}.review{background:var(--white);padding:42px}.review q{font-family:"Libre Baskerville",serif;font-size:20px;line-height:1.6}.review .author{display:block;margin-top:25px;font-size:12px;color:#777}
+.faq{background:#f0ede6}.faq-list{max-width:850px;margin:45px auto 0;border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:0}summary{list-style:none;cursor:pointer;padding:24px 0;font-family:"Libre Baskerville",serif;font-size:18px;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-family:"DM Sans";font-size:22px;color:#a1814d}details[open] summary:after{content:"−"}details p{max-width:720px;color:var(--muted);padding:0 0 25px;margin:0}
+.contact{background:var(--navy);color:white}.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px}.contact .copy{color:#c0c4c7}.contact-info{margin-top:35px;border-top:1px solid rgba(255,255,255,.16)}.info-row{padding:17px 0;border-bottom:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:110px 1fr;font-size:14px}.info-row b{font-weight:500;color:#d5bd91}.map{min-height:390px;background:#dedbd4;border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden}.map iframe{width:100%;height:100%;min-height:390px;border:0;filter:grayscale(1) contrast(.9)}
+footer{background:#0a1016;color:#aeb2b4;padding:35px 0}.footer-flex{display:flex;justify-content:space-between;gap:30px;align-items:end}.footer-brand{color:white;font-family:"Libre Baskerville",serif;font-size:18px}.foot-small{font-size:11px;max-width:430px;text-align:right}
+@media(max-width:800px){.wrap{width:min(calc(100% - 34px),var(--max))}.nav{height:72px}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#101a25;padding:22px 28px;flex-direction:column;align-items:flex-start;gap:20px}.menu{display:block}header.open nav{display:flex}.nav-cta{display:none}.hero{min-height:690px}.hero p{font-size:16px}.grid2,.focus-layout,.contact-grid{grid-template-columns:1fr;gap:45px}.photo{height:390px}section{padding:82px 0}.focus-layout{gap:20px}.area{grid-template-columns:35px 1fr 20px;gap:14px}.area h3{font-size:17px}.review-head{display:block}.google{text-align:left;margin-top:20px}.review-grid{grid-template-columns:1fr}.review{padding:30px}.review q{font-size:17px}.difference .photo{height:350px}.footer-flex{display:block}.foot-small{text-align:left;margin-top:18px}}
+</style>
+</head>
+<body>
+<header id="header"><div class="wrap nav">
+<a class="brand" href="#inicio"><strong>MARCO LUNA</strong><span>ADVOCACIA E ASSESSORIA JURÍDICA</span></a>
+<nav>
+<a href="#inicio">Início</a><a href="#escritorio">O Escritório</a><a href="#atuacao">Atuação</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a><a class="nav-cta" href="https://wa.me/5511976276727" target="_blank">Falar com o escritório</a>
+</nav><button class="menu" aria-label="Abrir menu">☰</button></div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">ADVOCACIA TRABALHISTA · SÃO PAULO</div>
+<h1>Direito do Trabalho com <em>estratégia</em>, clareza e atendimento próximo.</h1>
+<p>Atuação jurídica voltada à defesa dos direitos e interesses de trabalhadores, com análise responsável de cada situação.</p>
+<div class="actions"><a class="btn primary" href="#escritorio">CONHEÇA O ESCRITÓRIO</a><a class="btn secondary" href="https://wa.me/5511976276727" target="_blank">FALAR COM O ADVOGADO</a></div>
+<div class="rating"><span class="stars">★★★★★</span><span><strong>5,0</strong> no Google · 61 avaliações</span></div>
+</div></div></section>
+
+<section class="intro" id="escritorio"><div class="wrap grid2"><div><div class="kicker">O Escritório</div><h2 class="title">Atendimento jurídico com seriedade e proximidade.</h2><p class="copy">O escritório Marco Luna Advocacia e Assessoria Jurídica atua na defesa dos direitos trabalhistas, oferecendo orientação jurídica clara, estratégica e responsável.</p><p class="copy">Cada atendimento parte da compreensão cuidadosa da situação apresentada, buscando esclarecer caminhos jurídicos possíveis de forma objetiva e transparente.</p></div><div class="photo" role="img" aria-label="Ambiente profissional de escritório"></div></div></section>
+
+<section class="focus" id="atuacao"><div class="wrap">
+<div class="focus-layout"><div><div class="kicker">Especialidade</div><h2 class="title">Direito do Trabalho</h2></div><div class="focus-note">Relações de trabalho podem envolver rescisões, verbas, jornada, indenizações, responsabilidade do empregador e outras questões que precisam ser examinadas de acordo com os fatos e documentos de cada caso.</div></div>
+<div class="areas">
+<div class="area"><span class="num">01</span><div><h3>Indenizações trabalhistas</h3><p>Análise de situações em que possa existir pedido de reparação relacionado à relação de trabalho, conforme o caso concreto.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">02</span><div><h3>Responsabilidade do empregador</h3><p>Orientação sobre possíveis responsabilidades decorrentes da relação de trabalho e das circunstâncias apresentadas.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">03</span><div><h3>Rescisão e verbas trabalhistas</h3><p>Análise de direitos relacionados ao encerramento do contrato, verbas e documentação.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">04</span><div><h3>Horas extras e jornada</h3><p>Questões relacionadas à jornada, horas extras, intervalos e registros de horário.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">05</span><div><h3>Direitos e verbas trabalhistas</h3><p>Análise individualizada de situações envolvendo direitos previstos na legislação trabalhista.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">06</span><div><h3>Processos trabalhistas</h3><p>Atuação e acompanhamento jurídico em demandas judiciais trabalhistas.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">07</span><div><h3>Acidentes e situações relacionadas ao trabalho</h3><p>Orientação sobre consequências trabalhistas de situações ocorridas no contexto laboral, mediante análise do caso.</p></div><span class="arrow">↗</span></div>
+<div class="area"><span class="num">08</span><div><h3>Assédio e danos no ambiente de trabalho</h3><p>Orientação sobre situações que possam envolver assédio, danos e responsabilidades na relação de trabalho.</p></div><span class="arrow">↗</span></div>
+</div></div></section>
+
+<section class="difference"><div class="wrap grid2"><div class="photo"></div><div><div class="kicker">Forma de atuação</div><h2 class="title">Uma relação mais próxima entre advogado e cliente.</h2><p class="copy">Cada situação possui suas particularidades. Por isso, o atendimento começa pela compreensão cuidadosa do caso, seguida de uma análise jurídica responsável e transparente.</p><div class="principles"><div class="principle"><span>Atendimento individualizado</span><span>01</span></div><div class="principle"><span>Comunicação clara</span><span>02</span></div><div class="principle"><span>Análise estratégica</span><span>03</span></div><div class="principle"><span>Atuação profissional</span><span>04</span></div></div></div></div></section>
+
+<section class="reviews"><div class="wrap"><div class="review-head"><div><div class="kicker">Experiência de atendimento</div><h2 class="title">O que dizem os clientes</h2></div><div class="google"><div class="stars">★★★★★</div><strong>5,0 no Google</strong><div>61 avaliações</div></div></div>
+<div class="review-grid"><article class="review"><q>Graças ao seu trabalho, obtive um ótimo resultado no meu caso.</q><span class="author">— Raquel Soares Oliveira</span></article><article class="review"><q>Dr Marco excelente profissional, me deu toda assistência necessária!!!!!!!</q><span class="author">— Mayara Gomes</span></article></div></div></section>
+
+<section class="faq" id="duvidas"><div class="wrap"><div class="kicker">Dúvidas</div><h2 class="title">Perguntas frequentes</h2><div class="faq-list">
+<details><summary>Como funciona o primeiro atendimento?</summary><p>O atendimento começa com a apresentação da situação e dos documentos disponíveis. A partir dessas informações, é possível avaliar os próximos passos e esclarecer as questões jurídicas pertinentes.</p></details>
+<details><summary>Quais situações trabalhistas podem ser analisadas pelo escritório?</summary><p>São analisadas, entre outras, questões envolvendo rescisão e verbas trabalhistas, jornada e horas extras, indenizações, responsabilidade do empregador, acidentes relacionados ao trabalho, assédio e processos trabalhistas. A possibilidade de atuação depende das circunstâncias de cada caso.</p></details>
+<details><summary>O atendimento pode ser realizado de forma online?</summary><p>Entre em contato com o escritório para verificar a modalidade de atendimento mais adequada à sua situação e disponibilidade.</p></details>
+<details><summary>Como entrar em contato com o escritório?</summary><p>Você pode entrar em contato pelo WhatsApp ou telefone (11) 97627-6727, de segunda a sexta-feira, das 09:00 às 18:00.</p></details>
+</div></div></section>
+
+<section class="contact" id="contato"><div class="wrap contact-grid"><div><div class="kicker">Contato</div><h2 class="title">Vamos conversar sobre o seu caso?</h2><p class="copy">Entre em contato com o escritório para apresentar sua situação e receber as orientações iniciais sobre o atendimento.</p><div class="contact-info">
+<div class="info-row"><b>Endereço</b><span>R. Álvares Penteado, 185 — Conj. 206<br>Centro Histórico de São Paulo<br>São Paulo — SP · 01012-001</span></div>
+<div class="info-row"><b>Telefone</b><span>(11) 97627-6727</span></div><div class="info-row"><b>Horário</b><span>Segunda a sexta · 09:00 às 18:00</span></div><div class="info-row"><b>Instagram</b><span>@advmarcoluna</span></div></div><div class="actions" style="margin-top:30px"><a class="btn primary" href="https://wa.me/5511976276727" target="_blank">FALAR PELO WHATSAPP</a></div></div>
+<div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=R.%20%C3%81lvares%20Penteado%2C%20185%2C%20S%C3%A3o%20Paulo%2C%20SP&output=embed" title="Localização do escritório Marco Luna"></iframe></div></div></section>
+</main>
+
+<footer><div class="wrap footer-flex"><div><div class="footer-brand">MARCO LUNA</div><div>Advocacia e Assessoria Jurídica · Direito do Trabalho · São Paulo — SP</div></div><div class="foot-small">Instagram · WhatsApp · Localização<br><br>As informações apresentadas neste site possuem caráter institucional e informativo.</div></div></footer>
+<script>
+const header=document.getElementById('header'), menu=document.querySelector('.menu');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>30));
+menu.addEventListener('click',()=>header.classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>header.classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='none';io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('section:not(.hero) .title, section:not(.hero) .photo, .area, .review').forEach(el=>{el.style.opacity=0;el.style.transform='translateY(16px)';el.style.transition='opacity .7s ease, transform .7s ease';io.observe(el)});
+</script>
+</body>
+</html>
